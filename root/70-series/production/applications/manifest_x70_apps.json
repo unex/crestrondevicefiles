@@ -201,11 +201,11 @@
                 "versionNumber": "1.0.0.202412110504.product"
             },
             {
-                "fileUrl": "https://devicefiles.crestron.io/apps/70-Series/Signed/msft_teamspanel-3_3_2.zip",
+                "fileUrl": "https://devicefiles.crestron.io/apps/70-Series/Signed/msft_teamspanel-3_7_0.zip",
                 "fileHashUrl": "https://crestrondevicefiles.blob.core.windows.net/70-series/production/applications/msft_teamspanel-hash.txt",
                 "fileType": "apk",
                 "packageName": "com.microsoft.skype.teams.ipphone",
-                "versionNumber": "1449/1.0.97.2025031901"
+                "versionNumber": "1449/1.0.97.2026286706"
             },
             {
                 "fileUrl": "https://devicefiles.crestron.io/apps/70-Series/Signed/Meeting4Display_Crestron_3_2_0.zip",
@@ -549,11 +549,11 @@
                 "versionNumber": "1.0.0.202412110504.product"
             },
             {
-                "fileUrl": "https://devicefiles.crestron.io/apps/70-Series/Signed/msft_teamspanel-3_3_2.zip",
+                "fileUrl": "https://devicefiles.crestron.io/apps/70-Series/Signed/msft_teamspanel-3_7_0.zip",
                 "fileHashUrl": "https://crestrondevicefiles.blob.core.windows.net/70-series/production/applications/msft_teamspanel-hash.txt",
                 "fileType": "apk",
                 "packageName": "com.microsoft.skype.teams.ipphone",
-                "versionNumber": "1449/1.0.97.2025031901"
+                "versionNumber": "1449/1.0.97.2026286706"
             },
             {
                 "fileUrl": "https://devicefiles.crestron.io/apps/70-Series/Signed/Meeting4Display_Crestron_3_2_0.zip",
@@ -897,11 +897,11 @@
                 "versionNumber": "1.0.0.202412110504.product"
             },
             {
-                "fileUrl": "https://devicefiles.crestron.io/apps/70-Series/Signed/msft_teamspanel-3_3_2.zip",
+                "fileUrl": "https://devicefiles.crestron.io/apps/70-Series/Signed/msft_teamspanel-3_7_0.zip",
                 "fileHashUrl": "https://crestrondevicefiles.blob.core.windows.net/70-series/production/applications/msft_teamspanel-hash.txt",
                 "fileType": "apk",
                 "packageName": "com.microsoft.skype.teams.ipphone",
-                "versionNumber": "1449/1.0.97.2025031901"
+                "versionNumber": "1449/1.0.97.2026286706"
             },
             {
                 "fileUrl": "https://devicefiles.crestron.io/apps/70-Series/Signed/Meeting4Display_Crestron_3_2_0.zip",

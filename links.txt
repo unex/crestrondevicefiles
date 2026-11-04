@@ -226,6 +226,7 @@ apps/70-Series/Signed/msft_adminagent-753.zip
 apps/70-Series/Signed/msft_authenticator-6_2410_7268.zip
 apps/70-Series/Signed/msft_intune-24_09_1.zip
 apps/70-Series/Signed/msft_teamspanel-3_3_2.zip
+apps/70-Series/Signed/msft_teamspanel-3_7_0.zip
 apps/70-Series/Signed/nw-display-4.0.6-as-3.0.24.zip
 apps/70-Series/Signed/oro-1.1.0.zip
 apps/70-Series/Signed/oro-1_3_0.zip
@@ -871,6 +872,7 @@ firmware/tsw-xx70_3.002.1050.001.puf
 firmware/tsw-xx70_3.002.1069.001.puf
 firmware/tsw-xx70_3.003.0020.002.puf
 firmware/tsw-xx70_3.003.0021.001.puf
+firmware/tsw-xx70_3.003.0029.001.puf
 firmware/tsw-xx80-mdep-user-prod_1.0004.0135.puf
 firmware/tsw-xx80-mdep-user-prod_1.0005.0055.puf
 firmware/tsw-xx80-mdep-user-prod_1.0005.0063.puf
@@ -878,6 +880,7 @@ firmware/tsw-xx80-mdep-user-prod_1.0005.0069.puf
 firmware/tsw-xx80-mdep-user-prod_1.0006.0047.puf
 firmware/tsw-xx80-mdep-user-prod_1.0601.0017.puf
 firmware/tsw-xx80-mdep-user-prod_1.0602.0029.puf
+firmware/tsw-xx80-mdep-user-prod_1.0602.0034.puf
 firmware/tsw-xx80-mdep-userdebug_0.250717.265.puf
 firmware/uc-audio-hub_uc-audio-pod_1.3.0127.00204.zip
 firmware/uc-engine-a_2021.09.14.puf
