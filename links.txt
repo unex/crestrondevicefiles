@@ -238,6 +238,7 @@ apps/70-Series/Signed/scproxy_release_sharingcloud_4.19.6s.zip
 apps/70-Series/Signed/sonos_16_1.zip
 apps/70-Series/Signed/spaceiq-release.zip
 apps/70-Series/Signed/spaceti-2_16_0.zip
+apps/70-Series/Signed/zrc-7_2_0_5611.zip
 apps/70-Series/Signed/zrc_6_3_5.zip
 apps/70-Series/Signed/zrc_6_5_5.zip
 apps/70-Series/Signed/zrc_6_6_5.zip
@@ -380,6 +381,7 @@ apps/TST-1080/h5display-1_3_0_172.zip
 apps/TST-1080/h5display_1_2_3_133.zip
 apps/TST-1080/h5display_1_2_3_139.zip
 apps/TST-1080/h5display_1_2_3_142.zip
+apps/TST-1080/zrc-7_2_0_5611.zip
 apps/TeamsRoom-1449_1.0.96.2024020802.apk
 apps/UC-2/CH_UC2_3_21_17.zip
 apps/UC-2/CH_UC2_4.1.13.zip
