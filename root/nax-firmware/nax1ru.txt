@@ -3,7 +3,7 @@
     "deviceModel": "DM-NAX-*",
     "filesToUpdate": [
       {
-        "fileUrl": "https://devicefiles.crestron.io/nax-firmware/dm-nax-4zsa_3.1.0139.11201_r590815.zip",
+        "fileUrl": "https://devicefiles.crestron.io/nax-firmware/dm-nax-4zsa_3.2.0182.17148_r619272.zip",
         "fileHashUrl": "https://crestrondevicefiles.blob.core.windows.net/nax-firmware/nax1ru-hash.txt",
         "fileType": "firmware"
       }

@@ -678,6 +678,7 @@ firmware/dm-nax_2.8.0095.04084.puf
 firmware/dm-nax_2.9.0078.13310.puf
 firmware/dm-nax_3.0.0227.19199.puf
 firmware/dm-nax_3.1.0103.18484.puf
+firmware/dm-nax_3.2.0182.20489.puf
 firmware/dmps3-4k-3x0-c_dmps3-4k-2x0-c_airmedia_autoupdate_1.3459.00105.puf
 firmware/dmps3-4k-3x0-c_dmps3-4k-2x0-c_airmedia_autoupdate_1.5010.00021.puf
 firmware/dmps3-4k-3x0-c_dmps3-4k-2x0-c_airmedia_autoupdate_1.5010.00023.puf
@@ -988,6 +989,7 @@ mercury/mercury_version.txt
 nax-firmware/btio-hash.txt
 nax-firmware/dm-nax-4zsa_1.0.0205.18120_r541353.zip
 nax-firmware/dm-nax-4zsa_3.1.0139.11201_r590815.zip
+nax-firmware/dm-nax-4zsa_3.2.0182.17148_r619272.zip
 nax-firmware/gemini.txt
 nax-firmware/gemini_hash.txt
 nax-firmware/nax-edge-hash.txt
