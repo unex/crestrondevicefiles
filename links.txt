@@ -131,6 +131,7 @@ aiop/manifest_x70_apps.json
 aiop/manifest_x70_firmware.json
 aiop/production/manifest_x70_apps.json
 aiop/production/manifest_x70_firmware.json
+aiop/production/tsw-xx70_version-teams.txt
 aiop/production/tsw-xx70_version.txt
 aiop/production/version-apk-x70.txt
 aiop/production/zrc6.0.02720.apk
@@ -873,6 +874,7 @@ firmware/tsw-xx70_3.002.0040.001.puf
 firmware/tsw-xx70_3.002.0043.001.puf
 firmware/tsw-xx70_3.002.1050.001.puf
 firmware/tsw-xx70_3.002.1069.001.puf
+firmware/tsw-xx70_3.002.1106.001.puf
 firmware/tsw-xx70_3.003.0020.002.puf
 firmware/tsw-xx70_3.003.0021.001.puf
 firmware/tsw-xx70_3.003.0029.001.puf
@@ -901,6 +903,7 @@ firmware/uc-sb2-cam-a_user_3.0.4352.puf
 firmware/uc-sb2-cam-a_user_3.0.4469.puf
 firmware/uc-sb2-cam-a_user_3.0.4513.puf
 firmware/uc-sb2-cam-a_user_3.0.4620.puf
+firmware/uc-sb2-cam-a_user_3.1.5329.puf
 firmware/uc-sb2-cam-a_zoomday1-user_0.231219.1106.puf
 firmware/uc-sb2-cam-a_zoomday1-user_0.240117.1127.puf
 firmware/uc-sb2-cam-a_zoomday1-user_0.240119.1133.puf

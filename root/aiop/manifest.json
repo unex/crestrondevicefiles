@@ -9,10 +9,10 @@
 				"versionNumber": "1.300000.1685"
 			},
 			{
-				"fileUrl": "https://devicefiles.crestron.io/firmware/uc-sb2-cam-a_user_3.0.4620.puf",
+				"fileUrl": "https://devicefiles.crestron.io/firmware/uc-sb2-cam-a_user_3.1.5329.puf",
 				"fileHashUrl": "https://crestrondevicefiles.blob.core.windows.net/aiop/version-teams.txt",
 				"fileType": "firmware-Teams",
-				"versionNumber": "3.0.4620"
+				"versionNumber": "3.1.5329"
 				},
 			{
 				"fileUrl": "https://devicefiles.crestron.io/firmware/uc-sb2-cam-a_1.3-user_1.300000.1685.puf",
