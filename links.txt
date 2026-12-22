@@ -720,6 +720,7 @@ firmware/i20-i12_2.1.02.img
 firmware/i20-i12_2.2.06.img
 firmware/iv-cam-i12D_1.0.0.39.img
 firmware/iv-cam-i12D_1.1.05.img
+firmware/iv-cam-i12D_2.1.12.img
 firmware/iv-cam-i20-i12_2.0.15.img
 firmware/iv-cam-i20-i12_2.2.06.img
 firmware/iv-cam-p20-p12_2.0.15.img
