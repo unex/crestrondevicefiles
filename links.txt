@@ -32,6 +32,7 @@
 70-series/production/applications/envoy-hash.txt
 70-series/production/applications/eptura-hash.txt
 70-series/production/applications/eventBoard-hash.txt
+70-series/production/applications/eventboard-hash.txt
 70-series/production/applications/gingco-hash.txt
 70-series/production/applications/indoor_finders-hash.txt
 70-series/production/applications/ioffice-hash.txt
@@ -215,6 +216,7 @@ apps/70-Series/Signed/dsclient_4.4.1008.zip
 apps/70-Series/Signed/envoy_v1_2_0.zip
 apps/70-Series/Signed/envoy_v1_6_1.zip
 apps/70-Series/Signed/eptura-1_0_0.zip
+apps/70-Series/Signed/eventboard-2_21_1.zip
 apps/70-Series/Signed/eventboard-v2.20.0.zip
 apps/70-Series/Signed/gingco_1.2.9.17.zip
 apps/70-Series/Signed/h5display-1_3_0_172.zip
@@ -273,6 +275,7 @@ apps/80-Series/Signed/appspace-2_79_0.zip
 apps/80-Series/Signed/appspace-2_97_0.zip
 apps/80-Series/Signed/appspace-2_98_1.zip
 apps/80-Series/Signed/askcody_v1.3.1.zip
+apps/80-Series/Signed/chrome-150_0_7871_115.zip
 apps/80-Series/Signed/crestronFull-14.23.zip
 apps/80-Series/Signed/crestronFull-14.27.zip
 apps/80-Series/Signed/door-tablet-cre_10_11_5.zip

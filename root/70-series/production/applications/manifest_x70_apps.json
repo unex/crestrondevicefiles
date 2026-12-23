@@ -179,7 +179,7 @@
         "versionNumber": "1.10.0",
         "downgradeable": false
       },
-	  {
+      {
         "fileUrl": "https://devicefiles.crestron.io/apps/70-Series/Signed/msft_teamspanel-3_7_0.zip",
         "fileHashUrl": "https://crestrondevicefiles.blob.core.windows.net/70-series/production/applications/msft_teamspanel-hash.txt",
         "fileType": "apk",
@@ -309,11 +309,11 @@
         "downgradeable": false
       },
       {
-        "fileUrl": "https://devicefiles.crestron.io/apps/70-Series/Signed/eventboard-v2.20.0.zip",
-        "fileHashUrl": "https://crestrondevicefiles.blob.core.windows.net/70-series/production/applications/eventBoard-hash.txt",
+        "fileUrl": "https://devicefiles.crestron.io/apps/70-Series/Signed/eventboard-2_21_1.zip",
+        "fileHashUrl": "https://crestrondevicefiles.blob.core.windows.net/70-series/production/applications/eventboard-hash.txt",
         "fileType": "apk",
         "packageName": "enderlabs.eventboardandroid.custom",
-        "versionNumber": "2.20.0-b4957c47",
+        "versionNumber": "2.21.1-676d976e",
         "downgradeable": false
       },
       {
@@ -506,7 +506,7 @@
         "versionNumber": "1.10.0",
         "downgradeable": false
       },
-	  {
+      {
         "fileUrl": "https://devicefiles.crestron.io/apps/70-Series/Signed/msft_teamspanel-3_7_0.zip",
         "fileHashUrl": "https://crestrondevicefiles.blob.core.windows.net/70-series/production/applications/msft_teamspanel-hash.txt",
         "fileType": "apk",
@@ -636,11 +636,11 @@
         "downgradeable": false
       },
       {
-        "fileUrl": "https://devicefiles.crestron.io/apps/70-Series/Signed/eventboard-v2.20.0.zip",
-        "fileHashUrl": "https://crestrondevicefiles.blob.core.windows.net/70-series/production/applications/eventBoard-hash.txt",
+        "fileUrl": "https://devicefiles.crestron.io/apps/70-Series/Signed/eventboard-2_21_1.zip",
+        "fileHashUrl": "https://crestrondevicefiles.blob.core.windows.net/70-series/production/applications/eventboard-hash.txt",
         "fileType": "apk",
         "packageName": "enderlabs.eventboardandroid.custom",
-        "versionNumber": "2.20.0-b4957c47",
+        "versionNumber": "2.21.1-676d976e",
         "downgradeable": false
       },
       {
@@ -963,11 +963,11 @@
         "downgradeable": false
       },
       {
-        "fileUrl": "https://devicefiles.crestron.io/apps/70-Series/Signed/eventboard-v2.20.0.zip",
-        "fileHashUrl": "https://crestrondevicefiles.blob.core.windows.net/70-series/production/applications/eventBoard-hash.txt",
+        "fileUrl": "https://devicefiles.crestron.io/apps/70-Series/Signed/eventboard-2_21_1.zip",
+        "fileHashUrl": "https://crestrondevicefiles.blob.core.windows.net/70-series/production/applications/eventboard-hash.txt",
         "fileType": "apk",
         "packageName": "enderlabs.eventboardandroid.custom",
-        "versionNumber": "2.20.0-b4957c47",
+        "versionNumber": "2.21.1-676d976e",
         "downgradeable": false
       },
       {
